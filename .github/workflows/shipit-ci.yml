@@ -1,0 +1,23 @@
+name: Shipit CI
+
+on:
+  push:
+    paths:
+      - 'apps/shipit/**'
+  pull_request:
+    paths:
+      - 'apps/shipit/**'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Go
+        uses: actions/setup-go@v4
+        with:
+          go-version: '1.20'
+      - name: Run go tests
+        run: |
+          cd apps/shipit
+          go test ./... -v
