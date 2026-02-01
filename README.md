@@ -1,3 +1,5 @@
+Repository: https://github.com/20121113jp/shipit
+
 # Shipit (OnePush)
 
 Shipit is a single-binary deployer for VPS: SSL, reverse proxy, Git webhook deploys.
